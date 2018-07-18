@@ -1,4 +1,4 @@
-Welcome to the NeMO-Broad-Demo-2018 wiki!
+# Welcome to the NeMO-Broad-Demo-2018 wiki!
 
 This demo will walk you through accessing data from the NeMO achives, uploading into the FireCloud/Single Cell Portal Environment, running a pipeline, and syncing outputs as an interactive study in the Portal. As we move forward, we will automate and increase the integration of the NeMO and FireCloud/Single Cell Portal Environments.
 
