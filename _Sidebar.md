@@ -4,4 +4,4 @@
 4. [Transfer Data to FireCloud/Single Cell Portal](https://github.com/BICCN/NeMO-Broad-Demo-2018/wiki)
 5. [Run the 10X pipeline](https://github.com/BICCN/NeMO-Broad-Demo-2018/wiki)
 6. [Synchronize Data](https://github.com/BICCN/NeMO-Broad-Demo-2018/wiki)
-7. [Things to Come](https://github.com/BICCN/NeMO-Broad-Demo-2018/wiki)
+7. [Things to Come](https://github.com/BICCN/NeMO-Broad-Demo-2018/wiki/Things-to-Come)
