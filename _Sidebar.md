@@ -2,6 +2,6 @@
 2. [Create a Single Cell Portal Study](https://github.com/BICCN/NeMO-Broad-Demo-2018/wiki/Create-a-Single-Cell-Portal-Study)
 3. [Search for Data in the NeMO Archives](https://github.com/BICCN/NeMO-Broad-Demo-2018/wiki/Search-for-Data-in-the-NeMO-Archives)
 4. [Transfer Data to FireCloud/Single Cell Portal](https://github.com/BICCN/NeMO-Broad-Demo-2018/wiki/Transfer-Data-to-Single-Cell-Portal)
-5. [Run the 10X pipeline](https://github.com/BICCN/NeMO-Broad-Demo-2018/wiki)
+5. [Run the 10X pipeline](https://github.com/BICCN/NeMO-Broad-Demo-2018/wiki/Run-the-10X-pipeline)
 6. [Synchronize Data](https://github.com/BICCN/NeMO-Broad-Demo-2018/wiki)
 7. [Things to Come](https://github.com/BICCN/NeMO-Broad-Demo-2018/wiki/Things-to-Come)
