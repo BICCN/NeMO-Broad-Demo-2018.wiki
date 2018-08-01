@@ -9,9 +9,3 @@ Thank you for your interest and feel free to send us feedback.
 Cordially,
 
 Tim and Anup
-
-graph TD;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
