@@ -1,5 +1,6 @@
 1. [Overview](https://github.com/BICCN/NeMO-Broad-Demo-2018/wiki)
 2. [Quick Start](https://github.com/BICCN/NeMO-Broad-Demo-2018/wiki/Quick-Start)
+3. [Log into the Single Cell Portal](https://github.com/BICCN/NeMO-Broad-Demo-2018/wiki/login)
 3. [Create a Single Cell Portal Study](https://github.com/BICCN/NeMO-Broad-Demo-2018/wiki/Create-a-Single-Cell-Portal-Study)
 4. [Search for Data in the NeMO Archives](https://github.com/BICCN/NeMO-Broad-Demo-2018/wiki/Search-for-Data-in-the-NeMO-Archives)
 5. [Transfer Data to FireCloud/Single Cell Portal](https://github.com/BICCN/NeMO-Broad-Demo-2018/wiki/Transfer-Data-to-Single-Cell-Portal)
