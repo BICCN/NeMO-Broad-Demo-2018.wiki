@@ -1,6 +1,6 @@
 # Summary
 
-To create an account simply log into the Single Cell Portal, you need a Google supported email.
+To create an account simply log into the Single Cell Portal, you need a Google supported email. Using your email simply log into the portal.
 
 # Step 1. Go to account sign in
 
