@@ -1,0 +1,3 @@
+# Summary
+
+**After you have run the workflow without error, one should synchronize those results to their study.** At first, files resulting from workflows are held in the bucket and not accessible to others so you can confirm the workflow successfully completed. After this confirmation, you can synchronize those files to your portal study, moving these files into your study. Once in the study, those files are public, private, or shared depending on your study.
