@@ -4,19 +4,15 @@ This section will show you how to create a study (associated with the BICCN) so 
 
 # About Studies and FireCloud Workspaces
 
-Every study created in the portal also comes with a workspace in [FireCloud](https://software.broadinstitute.org/firecloud/), which has an attached Google Cloud Storage bucket.  This is where uploaded data files are stored.  When you create a study, you will receive an invitation email from FireCloud asking you to complete your registration.  While you can still interact with your study & data through the portal, you will not be able to view your FireCloud workspace or associated Google storage bucket until you complete the registration.
+Every study created in the portal also comes with a workspace in [FireCloud](https://software.broadinstitute.org/firecloud/), which has an attached Google Cloud Storage bucket.  This is where uploaded data files are stored.  When you create a study, you will receive an invitation email from FireCloud asking you to complete your registration.  While you can still interact with your study & data through the portal, you will not be able to view your FireCloud workspace or associated Google storage bucket until you complete the registration. ***For the BICCN, it is important to register for FireCloud so please follow the directions on the email, this requires logging into FireCloud and filling out a quick profile (less then a minute).***
 
 # Creating a Study
 
 ## Start at the portal home page.
 [Visit the site here](https://portals.broadinstitute.org/single_cell)
 
-## Log in
-If you have not already, log in. 
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/create_account/00_home.png)
-
-Log in with your google account credentials.
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/create_study/01_google_login.png)
+## Log in to the portal
+[Log in Section](https://github.com/BICCN/NeMO-Broad-Demo-2018/wiki/Login)
 
 ## After log in, add a study
 After log in, you will be able to view your studies and add new ones. In the upper right corner, click on your user name and then click on "+ Add a Study".
