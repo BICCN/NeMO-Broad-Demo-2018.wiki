@@ -29,4 +29,6 @@ Once you have narrowed down your search to identify the datasets, click on the "
 ## Download Manifest File
 Click on the shopping cart to view the contents of the shopping cart. Click on the Download button to download the manifest file to the local computer. You may also optionally download the metadata associated with the files in the manifest.
 
+[[site_figures/nemo_data_portal/nemo_download_manifest.png]]
+
 [top](#top)
