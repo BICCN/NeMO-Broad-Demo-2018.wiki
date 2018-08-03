@@ -20,19 +20,32 @@ After log in, you will be able to view your studies and add new ones. In the upp
 
 ## Name the study
 Give your study a name, this will be how people refer to and identify your study in the portal.
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/create_study/03_add_study_name.png)
+![](https://github.com/BICCN/NeMO-Broad-Demo-2018/blob/master/figures/biccn-create-study-name.png)
+
+## Select billing
+Please select "BCDC" for billing, if this is not available to you please contact us at single_cell_portal@broadinstitute.org.
+
+![](https://github.com/BICCN/NeMO-Broad-Demo-2018/blob/master/figures/biccn-create-study-billing.png)
 
 ## Set data embargo if needed (optional)
 Select a time in the calendar after when data associated with the study can be downloaded. This is **not** a required step. Private data is always private, no matter embargo status. This only affects public data.
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/create_study/04_add_study_embargo.png)
+![](https://github.com/BICCN/NeMO-Broad-Demo-2018/blob/master/figures/biccn-create-study-embargo.png)
 
 ## Set study permissions
 Indicate if the study is private (only seen by the study owner and collaborators with permission) or public (seen by all).
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/create_study/05_add_study_public.png)
+![](https://github.com/BICCN/NeMO-Broad-Demo-2018/blob/master/figures/biccn-create-study-public.png)
+
+## Workspace
+You are not using an existing workspace, please leave this as "no" and skip.
+![](https://github.com/BICCN/NeMO-Broad-Demo-2018/blob/master/figures/biccn-create-study-workspace.png)
+
+## Select a Branding
+Please select BCDC for branding.
+![](https://github.com/BICCN/NeMO-Broad-Demo-2018/blob/master/figures/biccn-create-study-branding.png)
 
 ## Describe the study
 The description will be prominent on the portal and will be the main way to communicate to others the context and design of your study. You are welcome to add your abstract, pictures, links or other items to create a rich description of your science.
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/create_study/07_add_study_desc.png)
+![](https://github.com/BICCN/NeMO-Broad-Demo-2018/blob/master/figures/biccn-create-study-decription.png)
 
 ## Complete creating the study
 Click the "Create Study" button.
