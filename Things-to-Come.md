@@ -1,1 +1,1 @@
-1. BICCN metadata integration.
+This is only the beginning, we are looking forward to making this as automated and integrated as possible to make sure the process is easy as possible. Please check back and feel free to reach out with feature requests.
