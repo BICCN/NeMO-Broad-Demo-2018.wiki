@@ -16,6 +16,6 @@ To log into the Single Cell Portal, you need a Google supported email. Simply cl
 
 # Step 3. Finished creating account!
 
-***On successful account creation, you will be brought to your studies overview page.*** If you have need of assistance when creating an account please contact single_cell_portal@broadinstitute.org .
+***On successful account creation, you will be brought to your studies overview page.*** If you have need of assistance when creating an account please contact single_cell_portal@broadinstitute.org . You will receive an email from FireCloud and will be signed up for FireCloud when you create an account for the Single Cell Portal. FireCloud is the cloud environment that backs the portal. 
 
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/create_account/02_profile_menu.png)
