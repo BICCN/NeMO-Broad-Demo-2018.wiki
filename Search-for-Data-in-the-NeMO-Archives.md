@@ -1,7 +1,6 @@
 <a name="top"></a>
-This page describes the method by which you can search for a dataset using the NeMO Portal (portal.nemoarchive.org) (See Figure 1), that can be transferred to FireCloud for analysis.
-
-[[site_figures/nemo_data_portal/nemo-archive-main-landing-page.png]]
+# Summary
+This page describes the method by which you can search for a dataset using the [NeMO Portal (portal.nemoarchive.org)](portal.nemoarchive.org) (See Figure 1), that can be transferred to FireCloud for analysis.
 
 This will include the following steps:
 
@@ -11,6 +10,11 @@ This will include the following steps:
 4. Use NeMO client to [transfer the data to FireCloud](#transfer-data-to-firecloud)
 5. [Install gsutil](#install-gsutil)
 6. [Install NeMO data client](#install-nemo-client)
+
+## Step 1. Go to the NeMO Archive Portal
+Please go to [NeMO Portal (portal.nemoarchive.org)](portal.nemoarchive.org). Here is what the site should look like.
+
+[[site_figures/nemo_data_portal/nemo-archive-main-landing-page.png]]
 
 ## Faceted Search
 NeMO Data Portal provides a simple faceted search query to help identify data of interest. The facets are shown on the left hand side of the data portal (See Figure 2). As you click on the facets the page dynamically updates the number of samples and files that match the criteria selected.
