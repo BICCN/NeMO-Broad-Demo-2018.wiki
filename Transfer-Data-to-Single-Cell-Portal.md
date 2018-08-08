@@ -5,7 +5,7 @@ This section describes how to take the manifest (produced by searching for data 
 * Use NeMO client to [transfer the data to FireCloud](#transfer-data-to-firecloud)
 * [Install NeMO data client](#install-nemo-client)
 
-## Install NeMO Client
+## Step 1. Install NeMO Client
 Please install the NeMO-FireCloud client to your local computer. This client takes the downloaded manifest file and your FireCloud credentials to transfer the file(s) from NeMO Archive to FireCloud storage bucket.
 
 [top](#top)
