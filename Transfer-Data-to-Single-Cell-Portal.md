@@ -10,12 +10,12 @@ Please install the NeMO-FireCloud client to your local computer. This client tak
 
 [top](#top)
 
-## Install gsutil
+## Step 2. Install gsutil
 FireCloud uses [Google Cloud Platform](https://cloud.google.com) to offer storage and analysis. To transfer data to GCP you will need to install gsutil, the utility provided by GCP for data transfers. You can find [gsutil](https://cloud.google.com/storage/docs/gsutil_install) here for your particular OS.
 
 [top](#top)
 
-## Transfer Data to FireCloud
+## Step 3. Transfer Data to FireCloud
 Run the NeMO-FireCloud client on the command line to transfer files from NeMO Archive to FireCloud storage bucket. To be able to run the client you will need the manifest file downloaded from NeMO and your FireCloud credentials.
 
 ```
