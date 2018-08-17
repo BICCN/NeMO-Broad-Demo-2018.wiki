@@ -23,7 +23,7 @@ Give your study a name, this will be how people refer to and identify your study
 ![](https://github.com/BICCN/NeMO-Broad-Demo-2018/blob/master/figures/biccn-create-study-name.png)
 
 ## Select billing
-Please select "brain-initiative-bcdc" for billing, if this is not available to you please contact us at single_cell_portal@broadinstitute.org.
+Please select "brain-initiative-bcdc" for billing, if this is not available to you please contact us at ttickle@broadinstitute.org.
 
 ![](https://github.com/BICCN/NeMO-Broad-Demo-2018/blob/master/figures/biccn-create-study-billing.png)
 
