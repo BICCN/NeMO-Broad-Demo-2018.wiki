@@ -7,7 +7,7 @@ As we move forward, we will automate and increase the integration of the NeMO an
 Thank you for your interest and feel free to send us feedback.
 
 For Help using [NeMO](http://nemoarchive.org) please contact nemo@som.umaryland.edu .  
-For help using the [Single Cell Portal](https://portals.broadinstitute.org/single_cell), please contact single_cell_portal@broadinstitute.org .
+For help using the [Single Cell Portal](https://portals.broadinstitute.org/single_cell), please contact single_cell_portal@broadinstitute.org .   
 To get access to BCDC Computes please contact ttickle@broadinstitute.org .
 
 Cordially,
