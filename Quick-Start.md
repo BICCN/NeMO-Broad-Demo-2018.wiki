@@ -1,5 +1,6 @@
 ## Very brief instructions.
 
+0. Please contact ttickle@broadinstitute.org to get access to BCDC pipeline computes.
 1. Go to the [Single Cell Portal](https://portals.broadinstitute.org/single_cell).
 2. Log in. [Details](https://github.com/BICCN/NeMO-Broad-Demo-2018/wiki/login).
 3. Make a study using the BCDC FireCloud Billing Object and BCDC Brand. [Details](https://github.com/BICCN/NeMO-Broad-Demo-2018/wiki/Create-a-Single-Cell-Portal-Study).
