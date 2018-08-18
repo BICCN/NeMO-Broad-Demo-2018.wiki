@@ -1,6 +1,12 @@
 # Summary
 
-**After you have run the workflow without error, one should synchronize those results to their study.** At first, files resulting from workflows are held in the bucket and not accessible to others so you can confirm the workflow successfully completed. After this confirmation, you can synchronize those files to your portal study, moving these files into your study. Once in the study, those files are public, private, or shared depending on your study.
+**After you have uploaded your data, you will need to synchronize those files to run pipelines.** The portal is made to allow you to have files in your bucket and are not yet recognized by the study or pipelines. For pipelines this helps you have a staging are to upload and move all your files into the storage before moving files over to be acted on by pipelines (which could be confusing if a collaborator was running pipelines but your were not finished uploading data for them).
+
+A couple of quick details:
+   - You do not have to Sync all files.   
+   - Un-Synced files will stay in your bucket unless deleted.   
+   - You can sync some files now and some files later.
+   - Files must be synced to run pipelines.
 
 ## Synchronizing a study 
 
@@ -32,41 +38,6 @@
 
 **NOTE: If you do not want a file to show up in your study, you can either leave the form blank, or click "Don't Sync" to remove the form from the page.  The portal will ignore that file for now.  You can add it in at a later date if you wish by re-running the 'Sync Workspace' function for this study.**
 
-#### Cluster Files
-
-If you select 'Cluster', you will be prompted to provide a name (what the cluster will be labeled), a description, labels for each axis, and optionally the domain ranges of each axis.  When you are finished, click 'Sync' to save your entry.
-
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sync_data/05_sync_cluster_info.png)
-
-After you sync the file, you will see a dialog notifying you that the file is being loaded into the portal, and that you will receive an email when it has completed.
-
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sync_data/06_sync_cluster_completed.png)
-
-#### Expression Matrices
-
-If you select 'Expression Matrix', you will be prompted to provide a description and a label to be used when plotting expression scores (will be an axis label).  When you are finished, click 'Sync' to save your entry.  You will see the same kind of completion dialog as with cluster files regarding email notifications.
-
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sync_data/07_sync_expression_info.png)
-
-
-#### Metadata Files
-
-If you select 'Metadata', you will be prompted to provide a description for the file.  When you are finished, click 'Sync' to save your entry.  You will see the same kind of completion dialog as with cluster files regarding email notifications.
-
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sync_data/09_sync_metadata_info.png)
-
-#### Gene Lists
-
-If you select 'Gene List', you will be prompted to provide a name for the list and a description.  When you are finished, click 'Sync' to save your entry.  You will see the same kind of completion dialog as with cluster files regarding email notifications.
-
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sync_data/08_sync_gene_list_info.png)
-
-#### Documentation/Other Files
-
-If you select 'Documentation' or 'Other', you will be prompted to provide a description for the file.  When you are finished, click 'Sync' to save your entry.  Since these files are not parsed and loaded into the portal, there is no email notification as the synchronization is already complete.
-
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sync_data/10_sync_misc_info.png)
-
 #### Primary Data Directories
 
 If you have uploaded multiple fastq files to your workspace, rather than entering information about each file individually, the portal will instead group files together by their directory path inside the Google storage bucket in your workspace.  You will see a form for each group of files showing you the location where they were found and the number of files found there.  You will be able to provide a description that will be used for all files found at that location.
@@ -74,16 +45,6 @@ If you have uploaded multiple fastq files to your workspace, rather than enterin
 In other words, if you had 3 directories at the locations /sample_a, /sample_b, and /sample_c, you would see forms for each location.  _**NOTE: The portal currently only supports one level of directory nesting.  Any subdirectories below the first will not be listed as separate entries.**_
 
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sync_data/11_sync_data_directory.png)
-
-### Synchronizing orphaned files
-
-**If you have previously entered information about a file in your study that the portal cannot find a matching entry for in your workspace, you will see an 'orphaned' file form instead of the normal one.  You can view these by clicking the 'Orphaned Study Files' header.  Here, you will have the option of designating which new file in your workspace the old entry was supposed to point at.  This is useful if you upload a new version of the file directly into the workspace and simply wish to update your entry in the portal to use that new version.**
-
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sync_data/14_orphaned_file_update.png)
-
-**You will also have the option to 'reparse' the file (re-load the data from the file back into the portal) if the contents have changed.  This will remove any of the old entries that were originally loaded from the previous file and replace them with the new ones from your new version.  Once you click 'Sync', the entry will be updated (and re-loaded if necessary).  You will see the normal confirmation dialog once that has completed.**
-
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sync_data/15_orphaned_file_compelted.png)
 
 ### Review Synchronized Files
 
