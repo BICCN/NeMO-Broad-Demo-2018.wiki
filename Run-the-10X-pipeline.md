@@ -1,9 +1,9 @@
 # Summary
 
-This section will show you how to run the 10X's cell ranger pipeline on uploaded 10Xv2 data in a study. These pipelines run in a cloud environment (Google Cloud Platform) and are intended to give an easy experience from running pipelines using raw files (currently fastq.gz) to offering a default interactive view of the study quickly. We are excited to make life easier!
+This section will show you how to run the 10X's cell ranger workflow on uploaded 10Xv2 data in a study. These workflows run in a cloud environment (Google Cloud Platform) and are intended to give an easy experience from running workflows using raw files (currently fastq.gz) to offering a default interactive view of the study quickly. We are excited to make life easier!
 
-# Step 1. Run pipeline
-## Go to the "Workflows" tab in your study.
+# Step 1. Run workflow
+## Go to the "Analysis" tab in your study.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/running_workflows/workflows_tab_v1.png)
 ## Select the workflow you would like to run and click next.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/running_workflows/select_workflows_v1.png)
@@ -15,7 +15,7 @@ Click next.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/running_workflows/select_samples_v1.png)
 ## Select parameters and submit.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/running_workflows/submit_workflow_v1.png)
-## Feel free to check in on the pipeline (click refresh as needed).
+## Feel free to check in on the workflow (click refresh as needed).
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/running_workflows/monitor_runs_v1.png)
 You can come back to the submission history to check on the status your workflows. Feel free to refresh as needed.
 
