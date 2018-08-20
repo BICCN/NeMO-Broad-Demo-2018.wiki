@@ -44,7 +44,7 @@ Please select BCDC for branding.
 ![](https://github.com/BICCN/NeMO-Broad-Demo-2018/blob/master/figures/biccn-create-study-brand.png)
 
 ## Describe the study
-The description will be prominent on the portal and will be the main way to communicate to others the context and design of your study. You are welcome to add your abstract, pictures, links or other items to create a rich description of your science.
+The description will be prominent on the portal and will be the main way to communicate to others the context and design of your study.
 ![](https://github.com/BICCN/NeMO-Broad-Demo-2018/blob/master/figures/biccn-create-study-description.png)
 
 ## Complete creating the study
