@@ -1,16 +1,18 @@
 # Summary
 
-**After you have uploaded your data, you will need to synchronize those files to run pipelines.** The portal is made to allow you to have files in your bucket and are not yet recognized by the study or pipelines. For pipelines this helps you have a staging are to upload and move all your files into the storage before moving files over to be acted on by pipelines (which could be confusing if a collaborator was running pipelines but your were not finished uploading data for them).
+**After you have uploaded your data, you will need to synchronize those files to run workflows.** The portal is made to allow you to have files in your bucket and are not yet recognized by the study or workflows. For workflows this helps you have a staging to upload and move all your files into the storage before moving files over to be acted on by workflows (which could be confusing if a collaborator was running workflows but you were not finished uploading data for them).
 
 A couple of quick details:
    - You do not have to Sync all files.   
    - Un-Synced files will stay in your bucket unless deleted.   
    - You can sync some files now and some files later.
-   - Files must be synced to run pipelines.
+   - Files must be synced to be used as inputs of workflows.
 
 ## Synchronizing a study 
 
 ### Log in and view list of studies
+
+[Log in details](https://github.com/BICCN/NeMO-Broad-Demo-2018/wiki/Login)
 
 **After logging in, select 'My Studies' from the profile dropdown.**
 
@@ -36,7 +38,7 @@ A couple of quick details:
 
 **For every file found in the workspace, you will be prompted to provide details for each one.  Depending on what type of file it is, the forms will update to match your selection.**
 
-**NOTE: If you do not want a file to show up in your study, you can either leave the form blank, or click "Don't Sync" to remove the form from the page.  The portal will ignore that file for now.  You can add it in at a later date if you wish by re-running the 'Sync Workspace' function for this study.**
+**NOTE: If you do not want a file to show up in your study, you can either leave the form blank or click "Don't Sync" to remove the form from the page.  The portal will ignore that file for now.  You can add it in at a later date if you wish by re-running the 'Sync Workspace' function for this study.**
 
 #### Primary Data Directories
 
