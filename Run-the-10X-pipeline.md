@@ -8,8 +8,10 @@ This section will show you how to run the 10X's cell ranger pipeline on uploaded
 ## Select the workflow you would like to run and click next.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/running_workflows/select_workflows_v1.png)
 ## Select the samples of interest and click next.
-The portal tried to guess file names and pairings. Please review and if they are not right please download, edit, upload, and save. When samples are paired and named correctly, select the samples you would like to run. If using the NeMO client, a sample-timestamp.txt file was uploaded to your bucket, feel free to download and use this to upload as file pairings. 
-Click next.
+The portal tried to guess file names and pairings. Please review and if they are not right please download, edit, upload, and save. When samples are paired and named correctly, select the samples you would like to run. If using the NeMO client, a sample-timestamp.txt file was uploaded to your bucket, feel free to download and use this to upload as file pairings.   
+
+Click next.   
+
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/running_workflows/select_samples_v1.png)
 ## Select parameters and submit.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/running_workflows/submit_workflow_v1.png)
