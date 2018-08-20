@@ -13,8 +13,6 @@ After a workflow has run in the portal, we provide a custom sync for you; we mak
 
 It is important to review what files will be synced or moved over to the portal study, but we hope this step is as simple as sanity checking what we are doing and clicking ok at the bottom.
 
-Just in case, here is a detailed explanation of the cell ranger sync.
-
 ## Step 1. Log in and view list of studies
 
 **After logging in, select 'My Studies' from the profile dropdown.**
