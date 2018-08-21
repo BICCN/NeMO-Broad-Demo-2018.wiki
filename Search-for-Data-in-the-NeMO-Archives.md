@@ -4,7 +4,7 @@ This page describes the method by which you can search for a dataset using the [
 
 This will include the following steps:
 
-1. Navigate to Data section of [NeMO Data Portal][#go-to-the-nemo-archive-portal]
+1. Navigate to Data section of [NeMO Data Portal](#go-to-the-nemo-archive-portal)
 2. Use [faceted or advanced search](#faceted-search) to identify the datasets of interest
 3. [Add the files to the shopping cart](#add-to-shopping-cart)
 4. [Download manifest file(s)](#download-manifest-file)
