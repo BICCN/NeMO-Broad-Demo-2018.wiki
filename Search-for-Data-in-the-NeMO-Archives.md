@@ -4,12 +4,11 @@ This page describes the method by which you can search for a dataset using the [
 
 This will include the following steps:
 
-1. Use [faceted or advanced search](#faceted-search) to identify the datasets of interest
-2. [Add the files to the shopping cart](#add-to-shopping-cart)
-3. [Download manifest file(s)](#download-manifest-file)
-4. Use NeMO client to [transfer the data to FireCloud](#transfer-data-to-firecloud)
-5. [Install gsutil](#install-gsutil)
-6. [Install NeMO data client](#install-nemo-client)
+1. Navigate to Data section of [NeMO Data Portal][#go-to-the-nemo-archive-portal]
+2. Use [faceted or advanced search](#faceted-search) to identify the datasets of interest
+3. [Add the files to the shopping cart](#add-to-shopping-cart)
+4. [Download manifest file(s)](#download-manifest-file)
+
 
 ## Step 1. Go to the NeMO Archive Portal
 Please go to [NeMO Portal (portal.nemoarchive.org)](portal.nemoarchive.org). Here is what the site should look like.
