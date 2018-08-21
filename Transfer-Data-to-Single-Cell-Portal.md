@@ -12,17 +12,17 @@ FireCloud uses [Google Cloud Platform](https://cloud.google.com) to offer storag
 
 [top](#top)
 
-## Step 3. Configure gsutil
+## Step 2. Configure gsutil
 Please configure the gsutil so you have already authenticated against FireCloud.
 
 [top](#top)
 
-## Step 2. Install NeMO Client
+## Step 3. Install NeMO Client
 Please install the NeMO-FireCloud client to your local computer. This client takes the downloaded manifest file and your FireCloud credentials to transfer the file(s) from NeMO Archive to FireCloud storage bucket.
 
 [top](#top)
 
-## Step 3. Transfer Data to FireCloud
+## Step 4. Transfer Data to FireCloud
 Run the NeMO-FireCloud client on the command line to transfer files from NeMO Archive to FireCloud storage bucket. To be able to run the client you will need the manifest file downloaded from NeMO and your FireCloud credentials.
 
 ```
