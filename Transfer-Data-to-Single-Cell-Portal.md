@@ -1,17 +1,24 @@
 # Summary
 This section describes how to take the manifest (produced by searching for data in the NeMO archives) and use it to upload data to a Single Cell Portal you have created.
 
-* [Install gsutil](#install-gsutil)
 * Use NeMO client to [transfer the data to FireCloud](#transfer-data-to-firecloud)
+* [Install gsutil](#install-gsutil)
+* [Configure gsutil](#config-gsutil)
 * [Install NeMO data client](#install-nemo-client)
 
-## Step 1. Install NeMO Client
-Please install the NeMO-FireCloud client to your local computer. This client takes the downloaded manifest file and your FireCloud credentials to transfer the file(s) from NeMO Archive to FireCloud storage bucket.
+
+## Step 1. Install gsutil
+FireCloud uses [Google Cloud Platform](https://cloud.google.com) to offer storage and analysis. To transfer data to GCP you will need to install gsutil, the utility provided by GCP for data transfers. You can find [gsutil](https://cloud.google.com/storage/docs/gsutil_install) here for your particular OS.
 
 [top](#top)
 
-## Step 2. Install gsutil
-FireCloud uses [Google Cloud Platform](https://cloud.google.com) to offer storage and analysis. To transfer data to GCP you will need to install gsutil, the utility provided by GCP for data transfers. You can find [gsutil](https://cloud.google.com/storage/docs/gsutil_install) here for your particular OS.
+## Step 3. Configure gsutil
+Please configure the gsutil so you have already authenticated against FireCloud.
+
+[top](#top)
+
+## Step 2. Install NeMO Client
+Please install the NeMO-FireCloud client to your local computer. This client takes the downloaded manifest file and your FireCloud credentials to transfer the file(s) from NeMO Archive to FireCloud storage bucket.
 
 [top](#top)
 
