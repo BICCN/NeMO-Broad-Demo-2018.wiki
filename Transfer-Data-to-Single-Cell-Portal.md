@@ -27,9 +27,9 @@ Run the NeMO-FireCloud client on the command line to transfer files from NeMO Ar
 
 ```
 Usage: nemo_firecloud_client
-    [-h] (-manifest MANIFEST)
-    [-destination DESTINATION]
-    [-retries RETRIES]
+    [-h|--help]
+    --manifest MANIFEST
+    --bucket BUCKET_ID
 
 ```
 
