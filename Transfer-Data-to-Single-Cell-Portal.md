@@ -49,7 +49,9 @@ Usage: nemo_firecloud_client.py
 
 Example:
 ```
-$ nemo_firecloud_client.py --bucket fc-c05a1b47-ce4a-8689-d8e8fca2dc0f --manifest manifest.tsv --directory /path/to/some/dir
+$ nemo_firecloud_client.py --bucket fc-c05a1b47-ce4a-8689-d8e8fca2dc0f \
+                           --manifest manifest.tsv \
+                           --directory /path/to/some/dir
 ```
 
 ## Step 5. Confirm data transferred correctly<a name="confirm"></a>
