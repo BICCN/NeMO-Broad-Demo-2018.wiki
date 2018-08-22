@@ -46,9 +46,17 @@ Usage: nemo_firecloud_client.py
 
 ```
 
-[top](#top)
-## Run Script (TODO)
-### Inputs for the script
-NeMO Manifest  
-Study Bucket  
-AUTH
+## Step 5. Confirm data transferred correctly
+Once the data transfer has completed, one should verify that the data has been placed in the GCP bucket so that the FireCloud system can access it. In the FireCloud workspace dashboard, there is a hyperlink with the ID of the bucket. If one clicks on the link, you will be able to browse the data that has been uploaded to GCP. The tree structure should look something like:
+
+```
+uploads-TIMESTAMP/
+├── fastqs
+│   ├── file1-I1.fastq.gz
+│   ├── file1-R1.fastq.gz
+│   └── file1-R2.fastq.gz
+│   ├── fileN-I1.fastq.gz
+│   ├── fileN-R1.fastq.gz
+│   └── fileN-R2.fastq.gz
+└── sample-TIMESTAMP.txt
+```
