@@ -47,6 +47,11 @@ Usage: nemo_firecloud_client.py
 
 ```
 
+Example:
+```
+$ nemo_firecloud_client.py --bucket fc-c05a1b47-ce4a-8689-d8e8fca2dc0f --manifest manifest.tsv --directory /path/to/some/dir
+```
+
 ## Step 5. Confirm data transferred correctly<a name="confirm"></a>
 Once the data transfer has completed, one should verify that the data has been placed in the GCP bucket so that the FireCloud system can access it. In the FireCloud workspace dashboard, there is a hyperlink with the ID of the bucket. If one clicks on the link, you will be able to browse the data that has been uploaded to GCP. The tree structure should look something like:
 
