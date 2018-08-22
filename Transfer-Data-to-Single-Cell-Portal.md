@@ -35,7 +35,7 @@ Please install the [NeMO-FireCloud client](https://github.com/nemoarchive/firecl
 [top](#top)
 
 ## Step 4. Transfer Data to FireCloud
-Run the NeMO-FireCloud client on the command line to transfer files from NeMO Archive to FireCloud storage bucket. To be able to run the client you will need the manifest file downloaded from NeMO.
+Run the nemo_firecloud_client script on the command line to transfer files from the NeMO Archive to the FireCloud storage bucket. To be able to run the client you will need the manifest file downloaded from NeMO. The script downloads data files from NeMO, unpacks them in working directory that you specify, and transmits them to a GCP bucket using a special structure that FireCloud requires. The script handles these details automatically for you.
 
 ```
 Usage: nemo_firecloud_client.py
