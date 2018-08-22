@@ -1,10 +1,11 @@
 # Summary
-This section describes how to take the manifest (produced by searching for data in the NeMO archives) and use it to upload data to a Single Cell Portal you have created.
+This section describes how to take the manifest (produced by searching for data in the NeMO archives) and use it to upload data to the Single Cell Portal bucket you have created.
 
-* Use NeMO client to [transfer the data to FireCloud](#transfer-data-to-firecloud)
+
 * [Install gsutil](#install-gsutil)
 * [Configure gsutil](#config-gsutil)
 * [Install NeMO data client](#install-nemo-client)
+* Use NeMO client to [transfer data to FireCloud](#transfer-data-to-firecloud)
 
 
 ## Step 1. Install gsutil
@@ -13,24 +14,35 @@ FireCloud uses [Google Cloud Platform](https://cloud.google.com) to offer storag
 [top](#top)
 
 ## Step 2. Configure gsutil
-Please configure the gsutil so you have already authenticated against FireCloud.
+Please configure gsutil on your local machine by authenticating against GCP/FireCloud. This is accomplished by executing the following command:
+
+```
+gcloud auth login
+```
+
+This will interactively take you through steps to establish your environment to be able to work with gsutil and FireCloud. If your configuration is successful you should be able to execute the following command without any errors.
+
+```
+gsutil ls gs://<your bucket ID>
+```
+If you have any files in this bucket you should be able to see the contents of the bucket.
 
 [top](#top)
 
-## Step 3. Install NeMO Client
-Please install the NeMO-FireCloud client to your local computer. This client takes the downloaded manifest file and your FireCloud credentials to transfer the file(s) from NeMO Archive to FireCloud storage bucket.
+## Step 3. Install NeMO FireCloud Client
+Please install the [NeMO-FireCloud client](github.com/nemoarchive/firecloud-client) to your local computer. This client takes the manifest file, and the bucket ID obtained from FireCloud Workspace Creation, to transfer the file(s) from NeMO Archive to the FireCloud bucket.
 
 [top](#top)
 
 ## Step 4. Transfer Data to FireCloud
-Run the NeMO-FireCloud client on the command line to transfer files from NeMO Archive to FireCloud storage bucket. To be able to run the client you will need the manifest file downloaded from NeMO and your FireCloud credentials.
+Run the NeMO-FireCloud client on the command line to transfer files from NeMO Archive to FireCloud storage bucket. To be able to run the client you will need the manifest file downloaded from NeMO.
 
 ```
 Usage: nemo_firecloud_client.py
     [-h|--help]
-    --directory WORKING_DIRECTORY
-    --manifest MANIFEST
-    --bucket BUCKET_ID
+    --directory <working directory>
+    --manifest <manifest file>
+    --bucket <your bucket ID>
 
 ```
 
