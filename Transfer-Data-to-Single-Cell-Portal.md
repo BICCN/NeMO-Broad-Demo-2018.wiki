@@ -30,7 +30,7 @@ If you have any files in this bucket you should be able to see the contents of t
 [top](#top)
 
 ## Step 3. Install NeMO FireCloud Client
-Please install the [NeMO-FireCloud client](github.com/nemoarchive/firecloud-client) to your local computer. This client takes the manifest file, and the bucket ID obtained from FireCloud Workspace Creation, to transfer the file(s) from NeMO Archive to the FireCloud bucket.
+Please install the [NeMO-FireCloud client](https://github.com/nemoarchive/firecloud-client) to your local computer. This client takes the manifest file, and the bucket ID obtained from FireCloud Workspace Creation, to transfer the file(s) from NeMO Archive to the FireCloud bucket.
 
 [top](#top)
 
