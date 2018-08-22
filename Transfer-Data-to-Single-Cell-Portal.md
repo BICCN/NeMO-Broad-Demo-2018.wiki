@@ -26,8 +26,9 @@ Please install the NeMO-FireCloud client to your local computer. This client tak
 Run the NeMO-FireCloud client on the command line to transfer files from NeMO Archive to FireCloud storage bucket. To be able to run the client you will need the manifest file downloaded from NeMO and your FireCloud credentials.
 
 ```
-Usage: nemo_firecloud_client
+Usage: nemo_firecloud_client.py
     [-h|--help]
+    --directory WORKING_DIRECTORY
     --manifest MANIFEST
     --bucket BUCKET_ID
 
