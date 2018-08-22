@@ -34,15 +34,19 @@ Once you have narrowed down the data, click on the "Files" tab to show a list of
 [top](#top)
 
 ## Step 3. Add To Shopping Cart
-Once you have narrowed down your search to identify the datasets, click on the "Files" tab to see the list of files associated with the search terms. You may select one or more, or all the files, and add them to the shopping cart. The shopping cart Icon on the top right of the page will display the number of items currently in the cart.  
+Once you have narrowed down your search to identify the datasets, you may click one or more of the files by clicking on the cart icon next to the file list, or choose all the files, and add them to the shopping cart.  
 
 [[site_figures/nemo_data_portal/nemo-add-to-shopping-cart.png]]
+
+The shopping cart icon on the top right of the page will display the number of items currently in the cart.
 
 [top](#top)
 
 ## Step 4. Download Manifest File
-Click on the shopping cart to view the contents of the shopping cart. Click on the Download button to download the manifest file to the local computer. You may also optionally download the metadata associated with the files in the manifest.
+Click on the shopping cart to view the contents of the shopping cart. You can download the manifest file which includes the information needed by the [NeMO-FireCloud Client](https://github.com/nemoarchive/firecloud-client) to fetch the data from NeMO.
 
 [[site_figures/nemo_data_portal/nemo-archive-download-manifest.png]]
+
+Click on the Download button to download the manifest file to the local computer. You may also optionally download the metadata associated with the files in the manifest by downloading the "File Metadata" file.
 
 [top](#top)
