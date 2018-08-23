@@ -10,12 +10,12 @@ This will include the following steps:
 4. [Download manifest file(s)](#download-manifest-file)
 
 
-## Step 1. Go to the NeMO Archive Portal
+## Step 1. Go to the NeMO Archive Portal <a name="go-to-the-nemo-archive-portal"></a>
 Please go to [NeMO Portal (portal.nemoarchive.org)](portal.nemoarchive.org). Here is what the site should look like.
 
 [[site_figures/nemo_data_portal/nemo-archive-main-landing-page.png]]
 
-## Step 2. Faceted Search
+## Step 2. Faceted Search <a name="faceted-search"></a>
 NeMO Data Portal provides a simple faceted search query to help identify data of interest. The facets are shown on the left hand side of the data portal. As you click on the facets the page dynamically updates the number of samples and files that match the criteria selected. The figure below shows the main data landing page.
 
 [[site_figures/nemo_data_portal/nemo-archive-data-landing-page.png]]
@@ -33,7 +33,7 @@ Once you have narrowed down the data, click on the "Files" tab to show a list of
 
 [top](#top)
 
-## Step 3. Add To Shopping Cart
+## Step 3. Add To Shopping Cart <a name="add-to-shopping-cart"></a>
 Once you have narrowed down your search to identify the datasets, you may click one or more of the files by clicking on the cart icon next to the file list, or choose all the files, and add them to the shopping cart.  
 
 [[site_figures/nemo_data_portal/nemo-add-to-shopping-cart.png]]
