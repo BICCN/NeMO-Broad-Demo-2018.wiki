@@ -25,13 +25,17 @@ NeMO Data Portal provides a simple faceted search query to help identify data of
 Select the 10X library type from the facets (shown with red outline), this will update the display to show all files
 that are related to 10X library type including fastq files, BAM files, and count matrices. See figure below.
 
+[[site_figures/nemo_data_portal/nemo-archive-data-select-library.png]]
+
+Once you have selected the 10X library type, narrow down the files to just sequence files. Use the "File Counts by File Format" panel to select the "fastq" filetypes. To select the file type either click on the section of pie chart corresponding to file type by hovering over the chart, or use the table icon on the top right of the panel to display as table and select the appropriate file type.
+
 [[site_figures/nemo_data_portal/nemo-archive-data-show-file-format.png]]
 
-Use the "File Counts by File Format" panel to select the "fastq" filetypes. To select the file type either click on the section of pie chart corresponding to file type by hovering over the chart, or use the table icon on the top right of the panel to display as table and select the appropriate file type. This will update the page to show fastq files generated from 10X libraries.
+This will update the page to show fastq files generated from 10X libraries. Once you have narrowed down the data, click on the "Files" tab to show a list of files that match the search criterion.
 
 [[site_figures/nemo_data_portal/nemo-archive-data-selected-fastq-file-format.png]]
 
-Once you have narrowed down the data, click on the "Files" tab to show a list of files that match the search criterion.
+
 
 [top](#top)
 
