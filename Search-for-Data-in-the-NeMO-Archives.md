@@ -11,9 +11,11 @@ This will include the following steps:
 
 
 ## Step 1. Go to the NeMO Archive Portal <a name="go-to-the-nemo-archive-portal"></a>
-Please go to [NeMO Portal (portal.nemoarchive.org)](portal.nemoarchive.org). Here is what the site should look like.
+Please go to [NeMO Portal (portal.nemoarchive.org)](http://portal.nemoarchive.org). Here is what the site should look like.
 
 [[site_figures/nemo_data_portal/nemo-archive-main-landing-page.png]]
+
+Click on the "Data" tab at the top-left or the "Data" button to switch to the faceted data search page of the portal.
 
 ## Step 2. Faceted Search <a name="faceted-search"></a>
 NeMO Data Portal provides a simple faceted search query to help identify data of interest. The facets are shown on the left hand side of the data portal. As you click on the facets the page dynamically updates the number of samples and files that match the criteria selected. The figure below shows the main data landing page.
