@@ -42,7 +42,7 @@ The shopping cart icon on the top right of the page will display the number of i
 
 [top](#top)
 
-## Step 4. Download Manifest File
+## Step 4. Download Manifest File <a name="download-manifest-file"></a>
 Click on the shopping cart to view the contents of the shopping cart. You can download the manifest file which includes the information needed by the [NeMO-FireCloud Client](https://github.com/nemoarchive/firecloud-client) to fetch the data from NeMO.
 
 [[site_figures/nemo_data_portal/nemo-archive-download-manifest.png]]
