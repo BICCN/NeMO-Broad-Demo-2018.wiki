@@ -1,6 +1,6 @@
 <a name="top"></a>
 # Summary
-This page describes the method by which you can search for a dataset using the [NeMO Portal (portal.nemoarchive.org)](portal.nemoarchive.org), that can be transferred to FireCloud for analysis.
+This page describes the method by which you can search for a dataset using the [NeMO Portal (portal.nemoarchive.org)](http://portal.nemoarchive.org), that can be transferred to FireCloud for analysis.
 
 This will include the following steps:
 
