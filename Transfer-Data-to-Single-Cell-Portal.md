@@ -10,7 +10,7 @@ This section describes how to take the manifest (produced by searching for data 
 
 
 ## Step 1. Install gsutil<a name="install-gsutil"></a>
-FireCloud uses [Google Cloud Platform](https://cloud.google.com) to offer storage and analysis. To transfer data to GCP you will need to install gsutil, the utility provided by GCP for data transfers. You can find [gsutil](https://cloud.google.com/storage/docs/gsutil_install) here for your particular OS.
+FireCloud uses [Google Cloud Platform](https://cloud.google.com) to offer storage and analysis. To transfer data to GCP you will need to install gsutil, the utility provided by GCP for data transfers. You can find gsutil [here](https://cloud.google.com/storage/docs/gsutil_install) for your particular OS.
 
 [top](#top)
 
