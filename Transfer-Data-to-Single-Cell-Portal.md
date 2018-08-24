@@ -4,7 +4,7 @@ This section describes how to take the manifest (produced by searching for data 
 
 1. [Install gsutil](#install-gsutil)
 1. [Configure gsutil](#config-gsutil)
-1. [Install NeMO data client](#install-client)
+1. [Install NeMO FireCloud client](#install-client)
 1. Use nemo_firecloud_client to [transfer data to FireCloud](#transfer)
 1. [Confirm data transferred correctly](#confirm)
 
@@ -24,7 +24,7 @@ gcloud auth login
 This will interactively take you through steps to establish your environment to be able to work with gsutil and FireCloud. If your configuration is successful you should be able to execute the following command without any errors.
 
 ```
-gsutil ls gs://<your bucket ID>
+gsutil ls gs://<bucket ID>
 ```
 If you have any files in this bucket you should be able to see the contents of the bucket.
 
@@ -43,7 +43,7 @@ Usage: nemo_firecloud_client
     [-h|--help]
     --directory <working directory>
     --manifest <manifest file>
-    --bucket <your bucket ID>
+    --bucket <bucket ID>
 
 ```
 
