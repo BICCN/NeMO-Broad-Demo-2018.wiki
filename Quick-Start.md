@@ -8,5 +8,5 @@
 5. Transfer your sequence data to your study's bucket. [Details](https://github.com/BICCN/NeMO-Broad-Demo-2018/wiki/Transfer-Data-to-Single-Cell-Portal).
 6. Sync your sequence data to the study [Details](https://github.com/BICCN/NeMO-Broad-Demo-2018/wiki/Synchronize-Data).
 7. Run a workflow in the portal. [Details](https://github.com/BICCN/NeMO-Broad-Demo-2018/wiki/Run-the-10X-pipeline).
-8. Sync you outputs from the workflow to the portal. [Details](https://github.com/BICCN/NeMO-Broad-Demo-2018/wiki/Synchronize-Analysis).
+8. Sync your outputs from the workflow to the portal. [Details](https://github.com/BICCN/NeMO-Broad-Demo-2018/wiki/Synchronize-Analysis).
 
