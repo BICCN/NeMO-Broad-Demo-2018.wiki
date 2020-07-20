@@ -1,3 +1,5 @@
+# This wiki is deprecated please go to [https://github.com/BICCN/nemo-terra-cloud-computing/wiki](https://github.com/BICCN/nemo-terra-cloud-computing/wiki) 
+
 # Summary
 
 This section will show you how to run the 10X's cell ranger workflow on uploaded 10Xv2 data in a study. These workflows run in a cloud environment (Google Cloud Platform) and are intended to give an easy experience from running workflows using raw files (currently fastq.gz) to offering a default interactive view of the study quickly. We are excited to make life easier!
