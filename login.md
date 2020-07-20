@@ -1,3 +1,5 @@
+# This wiki is deprecated please go to [https://github.com/BICCN/nemo-terra-cloud-computing/wiki](https://github.com/BICCN/nemo-terra-cloud-computing/wiki) 
+
 # Summary
 
 To create an account simply log into the [Single Cell Portal](https://portals.broadinstitute.org/single_cell), you need a Google supported email. Using your email simply log into the portal.
