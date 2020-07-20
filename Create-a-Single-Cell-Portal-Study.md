@@ -1,3 +1,5 @@
+# This wiki is deprecated please go to [https://github.com/BICCN/nemo-terra-cloud-computing/wiki](https://github.com/BICCN/nemo-terra-cloud-computing/wiki) 
+
 # Summary
 
 This section will show you how to create a study (associated with the BICCN) so that you can load data into the study and run pipelines.
