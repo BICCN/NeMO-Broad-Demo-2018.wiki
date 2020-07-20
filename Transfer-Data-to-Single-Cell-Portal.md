@@ -1,3 +1,5 @@
+# This wiki is deprecated please go to [https://github.com/BICCN/nemo-terra-cloud-computing/wiki](https://github.com/BICCN/nemo-terra-cloud-computing/wiki) 
+
 # Summary
 This section describes how to take the manifest (produced by searching for data in the NeMO archives) and use it to upload data to the Single Cell Portal bucket you have created.
 
