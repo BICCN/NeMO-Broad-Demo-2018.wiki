@@ -1,3 +1,5 @@
+# This wiki is deprecated please go to [https://github.com/BICCN/nemo-terra-cloud-computing/wiki](https://github.com/BICCN/nemo-terra-cloud-computing/wiki) 
+
 # Summary
 
 **After you have uploaded your data, you will need to synchronize those files to run workflows.** The portal is made to allow you to have files in your bucket and are not yet recognized by the study or workflows. For workflows this helps you have a staging to upload and move all your files into the storage before moving files over to be acted on by workflows (which could be confusing if a collaborator was running workflows but you were not finished uploading data for them).
