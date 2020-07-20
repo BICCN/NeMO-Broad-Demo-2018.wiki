@@ -1,3 +1,5 @@
+# This wiki is deprecated please go to [https://github.com/BICCN/nemo-terra-cloud-computing/wiki](https://github.com/BICCN/nemo-terra-cloud-computing/wiki) 
+
 # Summary
 
 **After you have run the workflow without error, one should synchronize those results to their study.** The portal is made to allow you to inspect your outputs of your workflows before officially putting them in your study. This is particularly important if your study is public or shared, it gives you the ability to catch bad runs before publicizing or sharing the files.
