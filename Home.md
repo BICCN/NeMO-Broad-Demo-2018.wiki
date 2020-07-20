@@ -1,3 +1,5 @@
+# This wiki is deprecated please go to [https://github.com/BICCN/nemo-terra-cloud-computing/wiki](https://github.com/BICCN/nemo-terra-cloud-computing/wiki)   
+
 # Welcome to the NeMO-Broad-Demo-2018 wiki!
 
 **In order to access to BCDC Computes, you will need to be added to the billing project. If this is your first time using this demo, please contact ttickle@broadinstitute.org.**
