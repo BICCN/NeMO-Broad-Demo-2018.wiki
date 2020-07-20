@@ -1,3 +1,5 @@
+# This wiki is deprecated please go to [https://github.com/BICCN/nemo-terra-cloud-computing/wiki](https://github.com/BICCN/nemo-terra-cloud-computing/wiki) 
+
 ## Very brief instructions.
 
 0. Please contact ttickle@broadinstitute.org to get access to BCDC workflow computes.
