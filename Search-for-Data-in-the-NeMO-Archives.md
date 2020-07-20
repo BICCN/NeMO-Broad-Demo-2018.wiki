@@ -1,3 +1,5 @@
+# This wiki is deprecated please go to [https://github.com/BICCN/nemo-terra-cloud-computing/wiki](https://github.com/BICCN/nemo-terra-cloud-computing/wiki) 
+
 <a name="top"></a>
 # Summary
 This page describes the method by which you can search for a dataset using the [NeMO Portal (portal.nemoarchive.org)](http://portal.nemoarchive.org), that can be transferred to FireCloud for analysis.
